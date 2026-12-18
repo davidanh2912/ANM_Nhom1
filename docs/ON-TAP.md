@@ -1,5 +1,7 @@
 # Ôn tập An ninh mạng với KeyVault
 
+**[Ôn riêng về khóa bí mật, chứng thư HTTPS và database](KHOA-VA-CHUNG-THU.md)** · Câu trả lời 30 giây, tám câu hỏi mở rộng và bốn bước kiểm tra trước lớp.
+
 **Câu hỏi xuyên suốt** — An đã nhập đúng mật khẩu đăng nhập và mã xác thực trên điện thoại. Vì sao An vẫn chưa đọc được mật khẩu GitHub đã lưu?
 
 Máy chủ đã xác minh danh tính của An và cấp phiên để lấy **bản mã**. Muốn đọc nội dung, trình duyệt còn phải dùng **mật khẩu chính** để mở khóa kho. Hai bước này bảo vệ hai việc khác nhau.

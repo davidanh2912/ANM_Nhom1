@@ -2,6 +2,12 @@
 
 Website quản lý mật khẩu và xác thực hai lớp bằng tiếng Việt cho đồ án An ninh mạng HaUI. Stack gồm React, Web Crypto, Node.js, SQLite và HTTPS. Ứng dụng chạy một origin và không cần dịch vụ đám mây.
 
+**[Bản nộp đã đóng gói · ANM_Nhom1.zip](nop-bai/ANM_Nhom1.zip)** có mã nguồn, tài liệu và ứng dụng đã build. Giải nén, mở terminal tại thư mục có `chay.mjs`, chạy `node chay.mjs` rồi mở [https://localhost:8443](https://localhost:8443). Cần Node.js từ 24.7 và OpenSSL. Bản này không cần cài pnpm. Xem `DOC-TRUOC.txt` trong ZIP.
+
+Mỗi thư mục chạy lần đầu tự tạo database SQLite, khóa và chứng thư riêng. Những tài khoản đã đăng ký trên máy khác không tự đồng bộ. Khi nộp bài hãy dùng ZIP nguyên gốc để tránh gửi kèm thư mục `.local` sau khi chạy.
+
+**[Vấn đáp về khóa bí mật, chứng thư HTTPS và database](docs/KHOA-VA-CHUNG-THU.md)** có lệnh trình diễn chỉ hiển thị thông tin công khai, độ dài khóa và tên bảng.
+
 **[Ôn tập kiến thức, chức năng và 10 câu hỏi vấn đáp có đáp án](docs/ON-TAP.md)**
 
 **[Đọc tài liệu thiết kế, mô hình STRIDE, sơ đồ kiến trúc, API, mẫu mã và test case](docs/THIET-KE.md)**
