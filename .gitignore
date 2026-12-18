@@ -1,0 +1,10 @@
+node_modules/
+dist/
+tmp/
+.local/
+*.sqlite*
+*.pem
+*.key
+.env*
+.DS_Store
+*.kvb

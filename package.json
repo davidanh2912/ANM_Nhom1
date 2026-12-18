@@ -1,0 +1,29 @@
+{
+  "name": "keyvault-haui",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.7.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "dev": "pnpm run build && node server/main.js --local",
+    "start": "node server/main.js",
+    "test": "node --test tests/*.test.js",
+    "test:browser": "pnpm run build && node tests/browser.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.3.2",
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
+    "lucide-react": "^1.93.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.3"
+  }
+}

@@ -1,0 +1,9 @@
+# Tài nguyên giao diện
+
+- Logo KeyVault là SVG cục bộ trong [web/public/logo.svg](../web/public/logo.svg).
+- [Hình khiên và chìa khóa](../web/public/shield.webp) tạo bằng công cụ ImageGen tích hợp, xuất WebP 660 × 440 để dùng trên web. Không gửi thông tin người dùng trong yêu cầu tạo hình.
+- Chữ Inter Variable do Fontsource phân phối, giấy phép SIL OFL. Biểu tượng thao tác dùng Lucide React, giấy phép ISC. Một số biểu tượng dịch vụ dùng Font Awesome Free Brands theo CC BY 4.0, các dấu hiệu nhận diện thuộc về chủ sở hữu tương ứng. Tất cả được đóng gói cục bộ.
+
+## Prompt ImageGen
+
+> Transparent-background production website illustration, a single elegant compact horizontal cluster of tactile 3D objects for a premium password manager dashboard. Wide canvas, aspect ratio 3:2. Main object is a chunky glossy periwinkle violet enamel rounded shield floating in a slight three-quarter isometric view, face toward viewer, top tilted slightly to the right, with a thick translucent lighter lavender glass layered chamfered bevel along its rim, vibrant saturated iris purple inner face, with one bold extruded white curved checkmark centered. Leaning diagonally up toward the right in front of the shield at its lower right, a separate realistic short chunky polished metallic silver classic key with round hollow bow, two teeth, reflecting purple light, bow on right and teeth pointing down left. A tiny floating glossy purple ball on left, a smaller lavender ball to upper right, two small lavender 4-point sparkles. Airy pleasing balanced 3d composition. Gorgeous clean softbox lighting from upper left, soft lavender shadows and bright highlights. Playful but sophisticated, like a polished macOS app 3D illustration, light theme, Octane render. All objects fully within frame, fill most of the canvas, transparent alpha background, no platform, no ground, no extra shapes. No text, labels, letters or watermark.
